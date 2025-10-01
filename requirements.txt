@@ -10,4 +10,6 @@ imageio>=2.2.0
 imageio-ffmpeg>=0.2.0
 scipy>=1.0.0
 tqdm>=4.0.0
-numba>=0.44.0
+numba==0.55.1
+msgpack==1.0.5
+msgpack-numpy==0.4.8
